@@ -19,7 +19,12 @@ export async function initializeDatabase() {
     console.log('Database synchronized');
 }
 
-app.use(cors());
+app.use(cors({
+    origin: 'https://mhmdagbaria1.github.io',
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
+    credentials: true
+}));
+
 app.use(json());
 app.use(socket);
 

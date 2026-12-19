@@ -1,0 +1,14 @@
+.Not-Found {
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 36px 28px;
+  text-align: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}

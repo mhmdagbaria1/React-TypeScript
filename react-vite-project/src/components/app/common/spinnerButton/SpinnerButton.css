@@ -1,0 +1,19 @@
+.SpinnerButton p {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.SpinnerButton i {
+  display: inline-flex;
+  align-items: center;
+}
+
+.SpinnerButton i img {
+  height: 16px;
+  width: 16px;
+}

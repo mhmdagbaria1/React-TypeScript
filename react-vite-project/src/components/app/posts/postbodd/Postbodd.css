@@ -1,0 +1,97 @@
+.Postbodd {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 22px 24px;
+  margin: 0;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.Postbodd:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.Postbodd .title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.Postbodd .by-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.Postbodd .by-line::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.Postbodd .body {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  padding: 4px 0 6px;
+  white-space: pre-wrap;
+}
+
+.Postbodd > div:not(.title):not(.by-line):not(.body):not(.Comments) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.Postbodd > div:not(.title):not(.by-line):not(.body):not(.Comments) .SpinnerButton button {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.Postbodd > div:not(.title):not(.by-line):not(.body):not(.Comments) .SpinnerButton button:hover {
+  background: var(--danger);
+  color: #ffffff;
+  border-color: var(--danger);
+}
+
+.Postbodd > div:not(.title):not(.by-line):not(.body):not(.Comments) > button {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  padding: 6px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.Postbodd > div:not(.title):not(.by-line):not(.body):not(.Comments) > button:hover {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}

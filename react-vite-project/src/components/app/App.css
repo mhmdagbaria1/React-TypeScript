@@ -1,0 +1,15 @@
+.App {
+  height: 100%;
+}
+
+.App:has(> .Layout > .Login) {
+  height: auto;
+  min-height: 100%;
+}
+
+@media (max-width: 860px) {
+  .App {
+    height: auto;
+    min-height: 100%;
+  }
+}

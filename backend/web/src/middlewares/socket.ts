@@ -1,13 +1,8 @@
-
 import { NextFunction, Response, Request } from "express";
 import { io, Socket } from "socket.io-client";
+import config from "config";
 
-const socket: Socket = io(
-    process.env.IO_SERVER || "https://socket-backend-sjxa.onrender.com",
-    {
-        autoConnect: true
-    }
-);
+const socket: Socket = io(config.get<string>("io.server"));
 
 declare global {
     namespace Express {

@@ -1,7 +1,7 @@
-
 import { Server } from 'socket.io'
+import config from 'config'
 
-const PORT = Number(process.env.PORT) || 3000
+const port = config.get<number>('server.port')
 
 const server = new Server({
     cors: {
@@ -18,6 +18,5 @@ server.on('connection', (socket) => {
     })
 })
 
-server.listen(PORT)
-
-console.log(`IO server started on port ${PORT}`)
+server.listen(port)
+console.log(`IO server started on port ${port}`)

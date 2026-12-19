@@ -1,12 +1,11 @@
-
 {
   "name": "io",
   "version": "1.0.0",
   "description": "",
-  "main": "dist/server.js",
+  "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/server.js"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --exec ts-node src/server"
   },
   "keywords": [],
   "author": "",
@@ -23,4 +22,3 @@
     "socket.io": "^4.8.0"
   }
 }
-

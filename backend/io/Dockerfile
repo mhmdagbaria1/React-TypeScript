@@ -1,8 +1,16 @@
+
 FROM node:20-alpine
+
 WORKDIR /app
-COPY package.json /app
+
+COPY package*.json ./
+
 RUN npm install
-COPY . /app
+
+COPY . .
+
 RUN npx tsc
-EXPOSE 3004
-CMD node /app/dist/server.js
+
+EXPOSE 10000
+
+CMD ["node", "dist/server.js"]

@@ -1,7 +1,13 @@
+
 import { NextFunction, Response, Request } from "express";
 import { io, Socket } from "socket.io-client";
-import config from 'config'
-import { DefaultEventsMap } from "socket.io/dist/typed-events";
+
+const socket: Socket = io(
+    process.env.IO_SERVER || "https://socket-backend-sjxa.onrender.com",
+    {
+        autoConnect: true
+    }
+);
 
 declare global {
     namespace Express {
@@ -11,8 +17,11 @@ declare global {
     }
 }
 
-export default function socket(req: Request, res: Response, next: NextFunction) {
-    const socket = io(config.get('io.server'))
-    req.ioSocket = socket
-    next()
+export default function socketMiddleware(
+    req: Request,
+    res: Response,
+    next: NextFunction
+) {
+    req.ioSocket = socket;
+    next();
 }
